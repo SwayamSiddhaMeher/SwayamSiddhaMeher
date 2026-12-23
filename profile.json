@@ -1,0 +1,11 @@
+{
+ "username": "SwayamSiddhaMeher",
+ "name": "Swayam Siddha Meher",
+ "accent": "#d7ff3c",
+ "roles": ["Final-year CSE student", "AI/ML", "NLP"],
+ "chips": ["@SwayamSiddhaMeher"],
+ "about": "BTech CSE student at GIET University, Gunupur. I build AI/ML and NLP projects.",
+ "links": [{"kind": "linkedin", "label": "LinkedIn", "handle": "in/swayam-siddha-meher", "url": "https://www.linkedin.com/in/swayam-siddha-meher-03ab29309/"}],
+ "projects": [{"repo": "Resume-and-Job-Description-Matcher", "description": "Matches resumes against job descriptions.", "language": "Python", "language_color": "#3572A5"}],
+ "tools": ["py", "git", "github"]
+}
